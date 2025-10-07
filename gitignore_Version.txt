@@ -1,0 +1,25 @@
+# Generic .gitignore
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Dependency directories
+node_modules/
+venv/
+__pycache__/
+
+# IDEs
+.vscode/
+.idea/
+
+# Build output
+dist/
+build/
+out/
+
+# Environment files
+.env
